@@ -40,4 +40,4 @@ f(x, y, z) = ((x ∨ z) → y') ∨ x'
 
 {x ∨ y'·z, x ∨ y, 0}
 
-![](image.png)
+![](/image.png)
