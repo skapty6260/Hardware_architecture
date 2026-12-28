@@ -34,10 +34,10 @@ f(x, y, z) = ((x ∨ z) → y') ∨ x'
 
 ## Задание 3.
 
-![](image%20copy.png)
+![](/homeworks/homework2/image_copy.png)
 
 ## Задание 4.
 
 {x ∨ y'·z, x ∨ y, 0}
 
-![](/image.png)
+![](/homeworks/homework2/image.png)
